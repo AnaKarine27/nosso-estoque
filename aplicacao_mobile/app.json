@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "NossoEstoque",
+    "slug": "nossoestoque",
+    "scheme": "nossoestoque",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["android", "ios"],
+    "userInterfaceStyle": "light",
+    "android": {"package": "br.edu.ifma.nossoestoque"},
+    "ios": {"bundleIdentifier": "br.edu.ifma.nossoestoque"},
+    "plugins": ["expo-router"]
+  }
+}

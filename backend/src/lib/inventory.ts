@@ -3,14 +3,27 @@ import { db } from './db';
 import { ApiError, counter, idSchema, parseId, readJson } from './http';
 
 const units = { quantity: true, minStock: true } as const;
+
 const category = { select: { id: true, name: true } } as const;
+
 const productRelations = { category };
+
 const categoryRelations = { _count: { select: { products: true } } } as const;
+
 const byName = [{ name: 'asc' }, { id: 'asc' }] as const;
+
 const name = (max: number) => z.string().trim().min(1).max(max);
+
 const categoryInput = z.object({ name: name(80) }).strict();
+
 const productInput = z.object({
   name: name(120),
+  imageUrl: z.string()
+  .trim()
+  .url()
+  .regex(/^https?:\/\//i)
+  .nullable()
+  .optional(),
   price: z.string().regex(/^\d{1,8}(\.\d{1,2})?$/),
   quantity: counter,
   minStock: counter,

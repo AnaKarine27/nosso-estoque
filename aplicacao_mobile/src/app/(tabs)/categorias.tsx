@@ -31,7 +31,7 @@ export default function Categories() {
     <InventoryFeedback />
     {!!error && <Notice kind="error" message={error} />}
     {data?.categories.map(category => <View key={category.id} style={[styles.card, styles.row]}>
-      <View style={styles.tile}><Icon name="folder-outline" size={23} color={colors.green} /></View>
+      <View style={styles.tile}><Icon name="pricetag-outline" size={23} color={colors.green} /></View>
       <View style={styles.grow}>
         <Text style={styles.label}>{category.name}</Text>
         <Text style={styles.muted}>{category._count.products} {category._count.products === 1 ? 'produto' : 'produtos'}</Text>

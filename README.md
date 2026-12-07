@@ -44,4 +44,4 @@ npm ci
 npm start
 ```
 
-Escaneie o QR code com Expo Go. No emulador Android, pressione `a` no terminal do Expo. No simulador iOS, pressione `i`. Caso a API falhe no celular físico, abra `http://IP-DO-COMPUTADOR:3000/api/dashboard` no navegador do celular e confira se a porta 3000 está acessível na rede privada. Reinicie o Expo após alterar seu `.env`. Consulte a documentação sobre [execução no dispositivo](https://docs.expo.dev/get-started/start-developing/) e [compatibilidade do Expo Go](https://docs.expo.dev/troubleshooting/expo-go-version-mismatch/).
+Escaneie o QR code com Expo Go. Caso a API falhe no celular físico, abra `http://IP-DO-COMPUTADOR:3000/api/dashboard` no navegador do celular e confira se a porta 3000 está acessível na rede privada. Reinicie o Expo após alterar seu `.env`.

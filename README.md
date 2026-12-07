@@ -6,7 +6,7 @@ O aplicativo tem quatro abas - Início, Produtos, Categorias e Alertas. Permite 
 
 ## Executar no computador e no celular
 
-Instale Node.js 22.13+ ou 24 LTS, npm, Docker com Compose e Expo Go compatível com SDK 58. O terminal deve começar na pasta `NossoEstoque`. Use o mesmo Wi-Fi no computador e no celular.
+Instale Node.js 22.13+ ou 24 LTS, npm, Docker com Compose e Expo Go compatível. O terminal deve começar na pasta `NossoEstoque`. Use o mesmo Wi-Fi no computador e no celular.
 
 ### 1. Banco de dados
 
